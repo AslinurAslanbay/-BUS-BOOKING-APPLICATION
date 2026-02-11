@@ -1,3 +1,4 @@
+
 Bus Booking Application Project
 A Flutter project.
 
@@ -8,22 +9,25 @@ Customizable: Easy to modify and extend.
 Technical Details
 Framework: Flutter (Dart)
 
-Backend & Services:
+## Technical Details
 
-Firebase Authentication (Email/Password)
-Firebase Realtime Database
-Firebase Messaging
-Key Dependencies:
+*   **Framework:** Flutter (Dart)
+*   **Backend & Services:**
+    *   Firebase Authentication (Email/Password)
+    *   Firebase Realtime Database
+    *   Firebase Messaging
+    
+*   **Key Dependencies:**
+    *   `table_calendar`: Calendar view for selecting dates.
+    *   `google_fonts`: Custom typography.
+    *   `fluttertoast`: Toast notifications.
+    *   `book_my_seat`: Seat booking UI helper.
 
-table_calendar: Calendar view for selecting dates.
-google_fonts: Custom typography.
-fluttertoast: Toast notifications.
-book_my_seat: Seat booking UI helper.
-Prerequisites
-Before you begin, ensure you have met the following requirements:
+### Prerequisites
 
 Flutter SDK: Install Flutter
 Dart SDK: Included with Flutter.
 IDE: VS Code, Android Studio, or IntelliJ IDEA with Flutter/Dart plugins installed.
+
 
 
