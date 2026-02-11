@@ -1,12 +1,26 @@
-# Bus Booking ApplicationProject
+# Bus Booking Application Project
 
-A new Flutter project.
+A Flutter project.
 
 ## 🚀 Features
 
 *   **Cross-platform:** Works on Android, iOS, Web, Windows, macOS, and Linux.
 *   **High Performance:** Built with Flutter for smooth 60fps animations.
 *   **Customizable:** Easy to modify and extend.
+
+## Technical Details
+
+*   **Framework:** Flutter (Dart)
+*   **Backend & Services:**
+    *   Firebase Authentication (Email/Password)
+    *   Firebase Realtime Database
+    *   Firebase Messaging
+    
+*   **Key Dependencies:**
+    *   `table_calendar`: Calendar view for selecting dates.
+    *   `google_fonts`: Custom typography.
+    *   `fluttertoast`: Toast notifications.
+    *   `book_my_seat`: Seat booking UI helper.
 
 ## 🛠️ Getting Started
 
@@ -21,9 +35,6 @@ Before you begin, ensure you have met the following requirements:
 *   **IDE:** VS Code, Android Studio, or IntelliJ IDEA with Flutter/Dart plugins installed.
 
 
-## 📱 Usage
-
-Add a few screenshots or GIFs here to show how your application works. This section is great for visually demonstrating the features of your app.
 
 
 
