@@ -4,7 +4,7 @@ A Flutter project.
 
 ## 🚀 Features
 
-*   **Cross-platform:** Works on Android, iOS, Web, Windows, macOS, and Linux.
+*   **Cross-platform:** Works on Android.
 *   **High Performance:** Built with Flutter for smooth 60fps animations.
 *   **Customizable:** Easy to modify and extend.
 
@@ -21,10 +21,6 @@ A Flutter project.
     *   `google_fonts`: Custom typography.
     *   `fluttertoast`: Toast notifications.
     *   `book_my_seat`: Seat booking UI helper.
-
-## 🛠️ Getting Started
-
-This project is a starting point for a Flutter application.
 
 ### Prerequisites
 
