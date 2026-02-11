@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "676991569933",
+    "project_id": "busbookingapp-e50f9",
+    "storage_bucket": "busbookingapp-e50f9.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676991569933:android:dd2a368ed328d536840544",
+        "android_client_info": {
+          "package_name": "com.example.busbookingapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "676991569933-ncsltepba8rp2kr928pao6lib5n3vfab.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7bIg_KV7xo12pvgCs3Ks96iDLSSJacDM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "676991569933-ncsltepba8rp2kr928pao6lib5n3vfab.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
